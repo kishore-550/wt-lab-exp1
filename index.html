@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lendi CSSE Department | Web Technology Lab</title>
+    <style>
+        body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #243247; background: #f4f7fb; }
+        header, footer { background: #12345a; color: white; text-align: center; padding: 1.5rem; }
+        nav { background: #205b91; padding: .8rem; text-align: center; }
+        nav a { color: white; margin: 0 .8rem; }
+        main { max-width: 1000px; margin: auto; padding: 1rem; }
+        section { background: white; padding: 1.2rem; margin: 1rem 0; border-radius: 8px; }
+        img { max-width: 100%; height: auto; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #74869a; padding: .6rem; text-align: center; }
+        label { display: block; margin-top: .7rem; }
+        input, select, textarea { max-width: 100%; padding: .45rem; }
+        @media (max-width: 600px) { nav a { display: inline-block; margin: .3rem; } }
+    </style>
+</head>
+<body>
+<header id="home">
+    <h1>Lendi Institute of Engineering and Technology</h1>
+    <h2>Department of Computer Science and Engineering</h2>
+    <p>Welcome to the CSE department</p>
+</header>
+<nav aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#courses">Courses</a><a href="#timetable">Timetable</a>
+</nav>
+<main>
+    <section id="about">
+        <h2>About Our Department</h2>
+        <p>Lendi Institute of Engineering and Technology is committed to quality technical education. The <strong>Computer Science and Engineering (CSE)</strong> department helps students build strong foundations in computing.</p>
+        <p>Students learn <b>programming</b>, explore <i>emerging technologies</i>, and develop <em>creative problem-solving</em> skills. We encourage <u>lifelong learning</u> and <mark>hands-on practice</mark>.</p>
+        <p>Our curriculum connects theory to practice: x<sup>2</sup> is an example of superscript, while H<sub>2</sub>O demonstrates subscript.</p>
+        <h3>Learning at Lendi</h3>
+        <p>Faculty and students work together on projects that address real needs in society.</p>
+        <img src="assets/college.jpg" alt="College campus">
+    </section>
+    <section id="courses">
+        <h2>Courses and Facilities</h2>
+        <h3>Steps to join</h3>
+        <ol><li>Meet the admission eligibility requirements.</li><li>Complete the application and document submission.</li><li>Confirm admission and attend orientation.</li></ol>
+        <h3>Department facilities</h3>
+        <ul><li>Computer laboratories</li><li>Digital library</li><li>High-speed campus network</li><li>Database Lab<ul><li>MySQL</li><li>MongoDB</li></ul></li></ul>
+        <h3>Course areas</h3>
+        <dl><dt>Web Technology</dt><dd>Design and development of standards-based websites.</dd><dt>Database Systems</dt><dd>Organization, querying and management of structured data.</dd></dl>
+    </section>
+    <section id="timetable">
+        <h2>Weekly Timetable</h2>
+        <table>
+            <caption>CSE Second Year — Sample Weekly Schedule</caption>
+            <thead><tr><th scope="col">Day</th><th scope="col">09:00–10:00</th><th scope="col">10:00–11:00</th><th scope="col">11:00–12:00</th><th scope="col">12:00–01:00</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Monday</th><td>Web Technology</td><td rowspan="2">Project work</td><td>Database Systems</td><td>Seminar and Library</td></tr>
+                <tr><th scope="row">Tuesday</th><td>Operating Systems</td><td>Computer Networks</td><td>Seminar and Library</td></tr>
+                <tr><th scope="row">Wednesday</th><td>Database Lab</td><td>Database Lab</td><td colspan="2">Seminar and Library</td></tr>
+                <tr><th scope="row">Thursday</th><td>Web Technology</td><td>Mathematics</td><td>Computer Networks</td><td>Mentoring</td></tr>
+                <tr><th scope="row">Friday</th><td>Project Lab</td><td>Project Lab</td><td>Operating Systems</td><td>Library</td></tr>
+            </tbody>
+        </table>
+    </section>
+    <section id="contact">
+        <h2>Enquiry Form</h2>
+        <form action="#contact" method="get">9
+            <label for="name">Name (required)</label><input id="name" name="name" type="text" required>
+            <label for="email">Email (required)</label><input id="email" name="email" type="email" required>
+            <label for="phone">Phone number</label><input id="phone" name="phone" type="tel">
+            <fieldset><legend>Gender</legend><label><input type="radio" name="gender" value="female"> Female</label><label><input type="radio" name="gender" value="male"> Male</label><label><input type="radio" name="gender" value="other"> Prefer not to say</label></fieldset>
+            <label for="department">Department</label><select id="department" name="department"><option value="">Select a department</option><option>CSE</option><option>ECE</option><option>Mechanical Engineering</option></select>
+            <label for="message">Message</label><textarea id="message" name="message" rows="4"></textarea>
+            <label><input type="checkbox" name="terms" required> I agree to be contacted regarding this enquiry.</label>
+            <button type="submit">Send</button> <button type="reset">Clear</button>
+        </form>
+    </section>
+</main>
+<footer>
+    <p>Lendi Institute of Engineering and Technology · Department of CSE</p>
+    <p>© 2026 Lendi Institute of Engineering and Technology</p>
+    <p><a href="https://www.w3.org/" target="_blank" rel="noopener noreferrer" style="color:white">W3C website</a></p>
+</footer>
+</body>
+</html>
+
